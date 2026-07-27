@@ -1,7 +1,7 @@
 const container = document.querySelector(".container");
 
 async function fetchUsers() {
-    const res = await fetch(" https://useradmin-api.onrender.com/User",{
+    const res = await fetch("https://useradmin-ox3m.onrender.com/User",{
         method:"GET"
     })
     
